@@ -1,4 +1,4 @@
-const CACHE = "stoa-v1";
+const CACHE = "stoa-v2";
 
 const SHELL = [
   "./index.html",

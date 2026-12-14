@@ -157,13 +157,6 @@ function rankCards() {
     .map((item) => item.id);
 }
 
-function metaLine(sectionName, card) {
-  const numeral = card.numeral || roman(card.number);
-  const total = roman(cards().length);
-  if (!numeral || !total) return sectionName;
-  return `${sectionName} · ${numeral} of ${total}`;
-}
-
 function coinMarkup(card) {
   const coin = card.coin || {};
   const name = coin.name || "";
@@ -174,10 +167,14 @@ function coinMarkup(card) {
   return `<span class="coin" role="img" aria-label="${escapeHtml(name)}"></span>`;
 }
 
+/* Poster rows: a small label column, then the text. */
 function quoteMarkup(quote) {
   if (!quote || !quote.text) return "";
-  const author = quote.author ? `<footer>${escapeHtml(quote.author)}</footer>` : "";
-  return `<blockquote class="quote"><p>${escapeHtml(quote.text)}</p>${author}</blockquote>`;
+  return `
+    <figure class="row quote">
+      <figcaption class="label">${escapeHtml(quote.author || "")}</figcaption>
+      <blockquote><p>${escapeHtml(quote.text)}</p></blockquote>
+    </figure>`;
 }
 
 function reverseMarkup(card) {
@@ -186,10 +183,16 @@ function reverseMarkup(card) {
     ["Try it today", card.try],
     ["Example", card.example]
   ].filter(([, text]) => text);
-  return parts.map(([heading, text], index) => {
-    const focus = index === 0 ? ` tabindex="-1" data-focus` : "";
-    return `<section><h3${focus}>${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></section>`;
+  return parts.map(([heading, text]) => {
+    return `<section class="row"><h3 class="label">${escapeHtml(heading)}</h3><p>${escapeHtml(text)}</p></section>`;
   }).join("");
+}
+
+function metaMarkup(sectionName, card) {
+  const numeral = card.numeral || roman(card.number);
+  const total = roman(cards().length);
+  const count = numeral && total ? `<span class="sr-only"> · </span><br>${escapeHtml(numeral)} of ${escapeHtml(total)}` : "";
+  return `<p class="meta">${escapeHtml(sectionName)}${count}</p>`;
 }
 
 function renderCard(card, sectionName) {
@@ -204,20 +207,24 @@ function renderCard(card, sectionName) {
     <article class="card${turned ? " is-turned" : ""}">
       <div class="card-inner">
         <div class="card-face card-front"${frontHidden}>
-          <p class="meta">${escapeHtml(metaLine(sectionName, card))}</p>
-          <div class="title-row">
+          <div class="head">
             ${title}
-            ${coinMarkup(card)}
+            ${metaMarkup(sectionName, card)}
           </div>
+          ${coinMarkup(card)}
           ${quoteMarkup(card.quote)}
-          <button type="button" class="use" data-action="use">Use it</button>
+          <button type="button" class="big" data-action="use">Use it <span aria-hidden="true">→</span></button>
         </div>
         <div class="card-face card-back"${backHidden}>
+          <div class="head head-back">
+            <button type="button" class="small" data-action="front"><span aria-hidden="true">← </span>Turn back</button>
+            <p class="numeral" aria-hidden="true">${escapeHtml(card.numeral || roman(card.number))}</p>
+          </div>
+          <h2 class="title" tabindex="-1" data-focus>${escapeHtml(card.title || "")}</h2>
           ${reverseMarkup(card)}
           <div class="card-actions">
-            <button type="button" data-action="front">Turn back</button>
-            <button type="button" data-action="to-consult">Try it with mine</button>
-            <button type="button" data-action="keep" data-id="${escapeHtml(card.id || "")}" aria-pressed="${kept ? "true" : "false"}">${kept ? "Kept" : "Keep"}</button>
+            <button type="button" class="big" data-action="to-consult">Try it with mine <span aria-hidden="true">→</span></button>
+            <button type="button" class="small keep" data-action="keep" data-id="${escapeHtml(card.id || "")}" aria-pressed="${kept ? "true" : "false"}">${kept ? "Kept" : "Keep"}</button>
           </div>
         </div>
       </div>
@@ -277,7 +284,7 @@ function renderKept() {
     const card = getCard(state.keptOpenId);
     if (card) {
       return `
-        <button type="button" data-action="close-kept">All kept</button>
+        <button type="button" class="small back-link" data-action="close-kept"><span aria-hidden="true">← </span>All kept</button>
         ${renderCard(card, "Kept")}
       `;
     }
