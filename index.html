@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stoa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 class="wordmark">Stoa</h1>
+    <nav aria-label="Sections">
+      <button type="button" data-view="today">Today</button>
+      <button type="button" data-view="consult">Consult</button>
+      <button type="button" data-view="kept">Kept</button>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <noscript>
+    <p class="status">Stoa needs JavaScript to show the cards.</p>
+  </noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

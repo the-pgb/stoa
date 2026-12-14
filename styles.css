@@ -1,0 +1,328 @@
+/* --ink on --paper is about 3.3:1, enough for large type only.
+   --ink-deep is the same red, darker, about 5.2:1 on --paper.
+   Small text uses it. The reverse is painted with it so paper text clears 4.5:1. */
+
+:root {
+  --ink: #e0452b;
+  --ink-deep: #ad2e1d;
+  --paper: #e6e5e1;
+  --page: #fbfaf7;
+  --font: "Hanken Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--page);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink-deep);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0.55rem 0;
+  min-height: 44px;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink-deep);
+  outline-offset: 3px;
+}
+
+.top,
+main {
+  width: min(40rem, 100%);
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding-top: 1.25rem;
+}
+
+.wordmark {
+  font-weight: 200;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--ink);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
+}
+
+nav button {
+  font-weight: 400;
+}
+
+nav button[aria-current="page"] {
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35rem;
+}
+
+main {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.status {
+  font-size: 1.0625rem;
+}
+
+.meta {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.consult h2,
+.card .title {
+  font-weight: 200;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  color: var(--ink);
+}
+
+.consult h2 {
+  margin: 0.85rem 0 1rem;
+  font-size: clamp(2rem, 8vw, 3rem);
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.choices button {
+  font-size: 1.625rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.emergency {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+}
+
+.follow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+  margin-top: 0.35rem;
+}
+
+.kept-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.kept-list button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+}
+
+.kept-title {
+  font-size: 1.75rem;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.kept-author {
+  font-size: 0.95rem;
+}
+
+.card {
+  position: relative;
+  overflow-wrap: break-word;
+}
+
+.card-face {
+  padding: 1.35rem 1.2rem 1.15rem;
+  transition: opacity 0.35s ease;
+}
+
+.card-front {
+  background: var(--paper);
+  color: var(--ink-deep);
+}
+
+.card-back {
+  background: var(--ink-deep);
+  color: var(--paper);
+}
+
+.card:not(.is-turned) .card-back,
+.card:not(.is-turned) .card-back *,
+.card.is-turned .card-front,
+.card.is-turned .card-front * {
+  pointer-events: none;
+}
+
+.card:not(.is-turned) .card-back,
+.card.is-turned .card-front {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.card-back :focus-visible {
+  outline-color: var(--paper);
+}
+
+.title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.title {
+  flex: 1 1 auto;
+  font-size: clamp(2.25rem, 10vw, 3.5rem);
+  overflow-wrap: break-word;
+}
+
+.coin {
+  display: block;
+  width: 4.25rem;
+  height: 4.25rem;
+  flex: none;
+  margin-top: 0.3rem;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+}
+
+img.coin {
+  display: block;
+  object-fit: cover;
+  border: 0;
+}
+
+.quote {
+  margin: 1.6rem 0 0;
+  padding: 0;
+  font-style: normal;
+}
+
+.quote p {
+  font-size: 1.625rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.quote footer {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.use {
+  margin-top: 1.75rem;
+  font-weight: 500;
+}
+
+.card-back section + section {
+  margin-top: 1.35rem;
+}
+
+.card-back h3 {
+  margin-bottom: 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.25rem;
+  margin-top: 1.6rem;
+}
+
+.card-back button {
+  font-weight: 500;
+}
+
+@media (min-width: 720px) {
+  .top {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-top: 1.75rem;
+  }
+
+  .top,
+  main {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .card-face {
+    padding: 1.75rem 1.6rem 1.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-face {
+    transition: none;
+  }
+}
