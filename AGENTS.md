@@ -19,7 +19,7 @@ The owner is a product designer. Design quality and tone matter as much as worki
 - No framework, no build step, no bundler. Plain HTML, CSS and JavaScript (ES modules) loaded by `index.html`.
 - Content lives in `data/cards.json`. Cards are added or edited there, never in code.
 - Fonts: Hanken Grotesk from Google Fonts. No other dependencies.
-- Deployed on Vercel from the `main` branch of `the-pgb/stoa`.
+- Deployed on Vercel from the `main` branch of `the-pgb/stoa`, live at https://stoa-hazel-five.vercel.app (Vercel project `stoa`).
 
 ## Files
 
