@@ -1,0 +1,742 @@
+{
+  "_about": "Stoa v1 deck. Source: 'Stoa deck: 20 cards (draft)' in the Linear Stoa project. Cards I to X approved 14 Dec 2026; XI to XX in review. coin.image is null until coin images are approved (PAU-17); the app shows a placeholder plate. quote.ref is kept here and not shown on the card.",
+  "options": {
+    "feeling": [
+      "worry",
+      "overwhelm",
+      "stuck",
+      "frustration",
+      "anger",
+      "shame",
+      "envy",
+      "grief"
+    ],
+    "topic": [
+      "work",
+      "relationships",
+      "family",
+      "health",
+      "money",
+      "future",
+      "myself",
+      "loss"
+    ],
+    "control": [
+      "hardly",
+      "some",
+      "most"
+    ]
+  },
+  "labels": {
+    "hardly": "Hardly any",
+    "some": "Some",
+    "most": "Most"
+  },
+  "cards": [
+    {
+      "id": "in-our-power",
+      "number": 1,
+      "numeral": "I",
+      "title": "In our power",
+      "quote": {
+        "text": "Some things are up to us. Some are not. Start there.",
+        "author": "Epictetus",
+        "ref": "Enchiridion 1"
+      },
+      "meaning": "Some of what worries you, you can change. Some you can't. Energy spent on the second part just wears you out.",
+      "try": "Take one thing on your mind. Split it into what's yours and what isn't. Put today's effort only into the first list.",
+      "example": "A job interview next week. Yours: how you prepare, what you say, getting some sleep. Not yours: who else applies, what they decide.",
+      "coin": {
+        "name": "Stater, Elis",
+        "subject": "Eagle and thunderbolt",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "worry",
+          "overwhelm",
+          "stuck"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family",
+          "health",
+          "money",
+          "future",
+          "myself",
+          "loss"
+        ],
+        "control": [
+          "some",
+          "most"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "the-story-you-tell",
+      "number": 2,
+      "numeral": "II",
+      "title": "The story you tell",
+      "quote": {
+        "text": "It isn't what happens that upsets us. It's what we tell ourselves about it.",
+        "author": "Epictetus",
+        "ref": "Enchiridion 5"
+      },
+      "meaning": "An event is one thing. The story you add to it is another. The story is usually what hurts, and it's the part you can rewrite.",
+      "try": "When something stings, write down what actually happened in one plain sentence. Then write the story you added. Notice the gap.",
+      "example": "What happened: \"My message got no reply.\" The story: \"They're annoyed with me.\" Plainer: \"They haven't replied yet.\"",
+      "coin": {
+        "name": "Tetradrachm, Athens",
+        "subject": "Athena and the owl",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "worry",
+          "anger",
+          "shame"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family",
+          "health",
+          "money",
+          "future",
+          "myself",
+          "loss"
+        ],
+        "control": [
+          "hardly",
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "the-view-from-above",
+      "number": 3,
+      "numeral": "III",
+      "title": "The view from above",
+      "quote": {
+        "text": "Look down on it all from high above, and see how small the fuss becomes.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 9.30"
+      },
+      "meaning": "Up close, a problem fills the whole view. From further away it takes its real size. Not nothing, just smaller.",
+      "try": "Picture your problem from above your street, then the city, then the country. Ask how much it will matter in a year.",
+      "example": "A tense email at work. From above: one message among millions sent today. In a year: probably forgotten.",
+      "coin": {
+        "name": "Two litrae, Syracuse",
+        "subject": "Two-faced head",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "worry",
+          "overwhelm",
+          "anger",
+          "envy"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family",
+          "health",
+          "money",
+          "future",
+          "myself",
+          "loss"
+        ],
+        "control": [
+          "hardly",
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "the-pause",
+      "number": 4,
+      "numeral": "IV",
+      "title": "The pause",
+      "quote": {
+        "text": "The best cure for anger is delay.",
+        "author": "Seneca",
+        "ref": "On Anger 2.29"
+      },
+      "meaning": "Anger wants you to act now. Waiting even a little lets the heat drop, so you choose what to do instead of reacting.",
+      "try": "Next time you feel the heat rise, wait ten breaths before you speak, send or reply. Then decide.",
+      "example": "An unfair comment in a meeting. Instead of answering at once, note it, wait, and raise it calmly afterwards.",
+      "coin": {
+        "name": "Stater, Lycia",
+        "subject": "Boar and tortoise",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "anger",
+          "frustration"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family"
+        ],
+        "control": [
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "suffering-in-advance",
+      "number": 5,
+      "numeral": "V",
+      "title": "Suffering in advance",
+      "quote": {
+        "text": "We suffer more in imagination than in reality.",
+        "author": "Seneca",
+        "ref": "Letters 13"
+      },
+      "meaning": "Worry runs the bad version again and again, before anything has happened. Most of those versions never arrive.",
+      "try": "Write down the outcome you fear. Then write what's actually happening right now. Deal with the second.",
+      "example": "Fear: \"The move will be a disaster.\" Now: \"One form to send this week.\" Send the form.",
+      "coin": {
+        "name": "Hemidrachm, Sikyon",
+        "subject": "Chimaera",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "worry",
+          "overwhelm"
+        ],
+        "topic": [
+          "future",
+          "health",
+          "money",
+          "work"
+        ],
+        "control": [
+          "hardly",
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "the-way-through",
+      "number": 6,
+      "numeral": "VI",
+      "title": "The way through",
+      "quote": {
+        "text": "What stands in the way becomes the way.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 5.20"
+      },
+      "meaning": "An obstacle isn't only a block. It often shows you the next thing to learn or the next step to take.",
+      "try": "Name one thing in your way. Ask: what would working through this make me better at? Take the smallest step.",
+      "example": "A rejected application. Working through it: ask for feedback, sharpen one case study, apply again.",
+      "coin": {
+        "name": "Tetradrachm, Amphipolis",
+        "subject": "Herakles in his lion skin",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "frustration"
+        ],
+        "topic": [
+          "work",
+          "future"
+        ],
+        "control": [
+          "some",
+          "most"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "do-it",
+      "number": 7,
+      "numeral": "VII",
+      "title": "Do it",
+      "quote": {
+        "text": "Stop arguing about what a good person is. Be one.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 10.16"
+      },
+      "meaning": "It's easy to talk about what we should do. Skip the talk and act. Small and now beats big and someday.",
+      "try": "Pick one thing you keep saying you'll do. Do ten minutes of it before you mention it again.",
+      "example": "Saying: \"I should get back into running.\" Doing: shoes on, ten minutes round the block, before lunch.",
+      "coin": {
+        "name": "Drachm, Himera",
+        "subject": "Rooster",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "shame"
+        ],
+        "topic": [
+          "myself",
+          "future"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "given-back",
+      "number": 8,
+      "numeral": "VIII",
+      "title": "Given back",
+      "quote": {
+        "text": "Never say 'I lost it.' Say 'I gave it back.'",
+        "author": "Epictetus",
+        "ref": "Enchiridion 11"
+      },
+      "meaning": "Everything we have, we have for a while. Seeing it as borrowed doesn't stop the grief, but it makes room for thanks alongside it.",
+      "try": "Think of something or someone you've lost. Write down one thing you were lucky to have while you had it.",
+      "example": "A friendship that faded. Lucky to have: years of good company, and what they taught you.",
+      "coin": {
+        "name": "Stater, Metapontion",
+        "subject": "Demeter and barley",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "grief"
+        ],
+        "topic": [
+          "loss",
+          "family",
+          "relationships"
+        ],
+        "control": [
+          "hardly"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "enough",
+      "number": 9,
+      "numeral": "IX",
+      "title": "Enough",
+      "quote": {
+        "text": "The poor person isn't the one with too little, but the one who always wants more.",
+        "author": "Seneca",
+        "ref": "Letters 2"
+      },
+      "meaning": "Wanting more has no finish line. Knowing what counts as enough is what makes you feel rich.",
+      "try": "Pick one thing you keep wanting to upgrade. Write down what \"enough\" would look like. Then check if you already have it.",
+      "example": "A better laptop. Enough: it runs your work and lasts two more years. You probably have that already.",
+      "coin": {
+        "name": "Octodrachm, Alexandria",
+        "subject": "Double cornucopia",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "envy",
+          "worry"
+        ],
+        "topic": [
+          "money"
+        ],
+        "control": [
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "not-like-them",
+      "number": 10,
+      "numeral": "X",
+      "title": "Not like them",
+      "quote": {
+        "text": "The best revenge is not to become like the one who wronged you.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 6.6"
+      },
+      "meaning": "When someone treats you badly, the pull is to answer in kind. Staying who you are is the win.",
+      "try": "Think of someone who's been unkind. Decide how you want to behave next time, whatever they do.",
+      "example": "A colleague takes credit for your work. Not like them: state the facts calmly to your manager, no digs.",
+      "coin": {
+        "name": "Hemidrachm, Sikyon",
+        "subject": "Dove",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "anger"
+        ],
+        "topic": [
+          "relationships",
+          "work",
+          "family"
+        ],
+        "control": [
+          "some"
+        ]
+      },
+      "status": "approved"
+    },
+    {
+      "id": "steady",
+      "number": 11,
+      "numeral": "XI",
+      "title": "Steady",
+      "quote": {
+        "text": "Be like the rock the waves keep breaking on. It stands firm, and the water around it calms.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 4.49"
+      },
+      "meaning": "You can't stop the waves. You can choose not to be knocked over by each one. Steadiness is a skill, not a mood.",
+      "try": "When something rattles you, put both feet flat, take three slow breaths, then carry on with what you were doing.",
+      "example": "A stream of urgent messages at once. Steady: answer them one at a time, in order, at your own pace.",
+      "coin": {
+        "name": "Drachm, Larissa",
+        "subject": "Grazing horse",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "anger",
+          "frustration",
+          "overwhelm"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family"
+        ],
+        "control": [
+          "hardly",
+          "some"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "nothing-great-is-sudden",
+      "number": 12,
+      "numeral": "XII",
+      "title": "Nothing great is sudden",
+      "quote": {
+        "text": "Nothing great happens all at once. Not even a grape or a fig.",
+        "author": "Epictetus",
+        "ref": "Discourses 1.15"
+      },
+      "meaning": "Good things take seasons, not days. Impatience makes slow progress feel like no progress.",
+      "try": "Pick one thing you're building. Write down what has already grown, however small.",
+      "example": "Learning Finnish. Grown so far: you can read the shop signs and order a coffee.",
+      "coin": {
+        "name": "Stater, Metapontion",
+        "subject": "Ear of barley",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "frustration"
+        ],
+        "topic": [
+          "work",
+          "future",
+          "myself"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "made-to-work-together",
+      "number": 13,
+      "numeral": "XIII",
+      "title": "Made to work together",
+      "quote": {
+        "text": "We were made to work together, like hands and feet, like the upper and lower teeth.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 2.1"
+      },
+      "meaning": "Other people will annoy you. You still need each other. Working against them is like one hand fighting the other.",
+      "try": "Think of someone you clash with. Find one thing you both want, and start the next conversation there.",
+      "example": "A partner who plans holidays differently. Both want: a week where everyone actually rests.",
+      "coin": {
+        "name": "Drachm, Kolophon",
+        "subject": "Lyre",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "anger",
+          "frustration"
+        ],
+        "topic": [
+          "relationships",
+          "work",
+          "family"
+        ],
+        "control": [
+          "some"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "know-the-port",
+      "number": 14,
+      "numeral": "XIV",
+      "title": "Know the port",
+      "quote": {
+        "text": "If you don't know which port you're sailing for, no wind is the right one.",
+        "author": "Seneca",
+        "ref": "Letters 71"
+      },
+      "meaning": "Hard choices get easier once you know where you're heading. Without that, every option looks equally good or bad.",
+      "try": "Before a decision, write one sentence on what you want a year from now. Then pick the option that sails towards it.",
+      "example": "Two job offers. The port: \"Work I'm proud of, home by six.\" Now compare them against that.",
+      "coin": {
+        "name": "Stater, Kroton",
+        "subject": "Tripod",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "worry"
+        ],
+        "topic": [
+          "future",
+          "work"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "worthy-of-the-best",
+      "number": 15,
+      "numeral": "XV",
+      "title": "Worthy of the best",
+      "quote": {
+        "text": "How long will you wait before you think yourself worthy of the best?",
+        "author": "Epictetus",
+        "ref": "Enchiridion 51"
+      },
+      "meaning": "We often wait to feel ready before we try. Readiness tends to come from trying, not before it.",
+      "try": "Name one thing you've been waiting to feel ready for. Do the first small part of it this week.",
+      "example": "Sharing your work publicly. First small part: post one project to one place, today.",
+      "coin": {
+        "name": "Stater, Corinth",
+        "subject": "Pegasos",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "shame"
+        ],
+        "topic": [
+          "myself",
+          "future"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "only-this-part",
+      "number": 16,
+      "numeral": "XVI",
+      "title": "Only this part",
+      "quote": {
+        "text": "Don't let the picture of your whole life crush you. Ask what, right now, is actually unbearable.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 8.36"
+      },
+      "meaning": "Looking back at everything, or ahead at everything, is too heavy. You only ever have to carry this moment.",
+      "try": "When regret or dread piles up, ask: what is hard about the next ten minutes? Handle that.",
+      "example": "\"I've wasted years.\" The next ten minutes: write the email you've been avoiding.",
+      "coin": {
+        "name": "Stater, Miletos",
+        "subject": "Lion looking back",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "shame",
+          "grief",
+          "stuck"
+        ],
+        "topic": [
+          "myself",
+          "loss"
+        ],
+        "control": [
+          "hardly"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "the-river",
+      "number": 17,
+      "numeral": "XVII",
+      "title": "The river",
+      "quote": {
+        "text": "Time is a river of passing things, with a strong current.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 4.43"
+      },
+      "meaning": "Everything moves on, the bad as well as the good. Holding on tight to how things were only makes the current harder.",
+      "try": "Name one change you're resisting. Write down one thing it might make possible.",
+      "example": "A favourite café closing. Might make possible: finding a new place on your new street.",
+      "coin": {
+        "name": "Tetradrachm, Syracuse",
+        "subject": "Arethousa and dolphins",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "worry",
+          "grief",
+          "overwhelm"
+        ],
+        "topic": [
+          "future",
+          "loss",
+          "work"
+        ],
+        "control": [
+          "hardly"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "the-same-end",
+      "number": 18,
+      "numeral": "XVIII",
+      "title": "The same end",
+      "quote": {
+        "text": "Alexander the Great and his mule driver both died. The same thing happened to both.",
+        "author": "Marcus Aurelius",
+        "ref": "Meditations 6.24"
+      },
+      "meaning": "Status and reputation feel huge, but they don't last. What lasts is how you treated people along the way.",
+      "try": "Notice one moment you compare yourself with someone. Ask how you'd act if neither of you had a title.",
+      "example": "Envy at a friend's promotion. Without titles: you'd just be glad for them. Tell them so.",
+      "coin": {
+        "name": "Tetradrachm",
+        "subject": "Ruler portrait, to pick from the coin shortlist",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "envy",
+          "shame"
+        ],
+        "topic": [
+          "work",
+          "myself",
+          "relationships"
+        ],
+        "control": [
+          "some"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "time-well-spent",
+      "number": 19,
+      "numeral": "XIX",
+      "title": "Time well spent",
+      "quote": {
+        "text": "Life isn't short. We just waste a lot of it.",
+        "author": "Seneca",
+        "ref": "On the Shortness of Life 1"
+      },
+      "meaning": "The time you have is usually enough. It slips away through small leaks, not big choices.",
+      "try": "Look back at yesterday. Find one hour that went nowhere, and decide what that hour is for today.",
+      "example": "An hour of scrolling after dinner. Today: the same hour for a walk or a book.",
+      "coin": {
+        "name": "Stater, Taras",
+        "subject": "Rider on horseback",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "overwhelm"
+        ],
+        "topic": [
+          "future",
+          "myself",
+          "work"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "draft"
+    },
+    {
+      "id": "this-hour",
+      "number": 20,
+      "numeral": "XX",
+      "title": "This hour",
+      "quote": {
+        "text": "Hold every hour in your hand. While we put things off, life rushes past.",
+        "author": "Seneca",
+        "ref": "Letters 1"
+      },
+      "meaning": "Today is the only day you can act on. Putting off feels free, but it costs time you don't get back.",
+      "try": "Choose one hour today and give it a single purpose. Protect it.",
+      "example": "9 to 10 tomorrow morning: the portfolio case study, phone in another room.",
+      "coin": {
+        "name": "Tetradrachm, Pella",
+        "subject": "Horse",
+        "image": null
+      },
+      "tags": {
+        "feeling": [
+          "stuck",
+          "overwhelm"
+        ],
+        "topic": [
+          "work",
+          "relationships",
+          "family",
+          "health",
+          "money",
+          "future",
+          "myself",
+          "loss"
+        ],
+        "control": [
+          "most"
+        ]
+      },
+      "status": "draft"
+    }
+  ]
+}
