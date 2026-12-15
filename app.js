@@ -161,7 +161,8 @@ function coinMarkup(card) {
   const coin = card.coin || {};
   const name = coin.name || "";
   if (typeof coin.image === "string" && coin.image) {
-    return `<img class="coin" src="${escapeHtml(coin.image)}" alt="${escapeHtml(name)}">`;
+    const alt = coin.subject ? `${name}: ${coin.subject}` : name;
+    return `<img class="coin" src="${escapeHtml(coin.image)}" alt="${escapeHtml(alt)}" width="640" height="640" decoding="async">`;
   }
   if (!name) return `<span class="coin" aria-hidden="true"></span>`;
   return `<span class="coin" role="img" aria-label="${escapeHtml(name)}"></span>`;

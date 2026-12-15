@@ -49,7 +49,7 @@
       "coin": {
         "name": "Stater, Elis",
         "subject": "Eagle and thunderbolt",
-        "image": null
+        "image": "assets/coins/in-our-power.webp"
       },
       "tags": {
         "feeling": [
@@ -90,7 +90,7 @@
       "coin": {
         "name": "Tetradrachm, Athens",
         "subject": "Athena and the owl",
-        "image": null
+        "image": "assets/coins/the-story-you-tell.webp"
       },
       "tags": {
         "feeling": [
@@ -131,7 +131,7 @@
       "coin": {
         "name": "Two litrae, Syracuse",
         "subject": "Two-faced head",
-        "image": null
+        "image": "assets/coins/the-view-from-above.webp"
       },
       "tags": {
         "feeling": [
@@ -173,7 +173,7 @@
       "coin": {
         "name": "Stater, Lycia",
         "subject": "Boar and tortoise",
-        "image": null
+        "image": "assets/coins/the-pause.webp"
       },
       "tags": {
         "feeling": [
@@ -207,7 +207,7 @@
       "coin": {
         "name": "Hemidrachm, Sikyon",
         "subject": "Chimaera",
-        "image": null
+        "image": "assets/coins/suffering-in-advance.webp"
       },
       "tags": {
         "feeling": [
@@ -243,7 +243,7 @@
       "coin": {
         "name": "Tetradrachm, Amphipolis",
         "subject": "Herakles in his lion skin",
-        "image": null
+        "image": "assets/coins/the-way-through.webp"
       },
       "tags": {
         "feeling": [
@@ -277,7 +277,7 @@
       "coin": {
         "name": "Drachm, Himera",
         "subject": "Rooster",
-        "image": null
+        "image": "assets/coins/do-it.webp"
       },
       "tags": {
         "feeling": [
@@ -310,7 +310,7 @@
       "coin": {
         "name": "Stater, Metapontion",
         "subject": "Demeter and barley",
-        "image": null
+        "image": "assets/coins/given-back.webp"
       },
       "tags": {
         "feeling": [
@@ -343,7 +343,7 @@
       "coin": {
         "name": "Octodrachm, Alexandria",
         "subject": "Double cornucopia",
-        "image": null
+        "image": "assets/coins/enough.webp"
       },
       "tags": {
         "feeling": [
@@ -375,7 +375,7 @@
       "coin": {
         "name": "Hemidrachm, Sikyon",
         "subject": "Dove",
-        "image": null
+        "image": "assets/coins/not-like-them.webp"
       },
       "tags": {
         "feeling": [
@@ -408,7 +408,7 @@
       "coin": {
         "name": "Drachm, Larissa",
         "subject": "Grazing horse",
-        "image": null
+        "image": "assets/coins/steady.webp"
       },
       "tags": {
         "feeling": [
@@ -444,7 +444,7 @@
       "coin": {
         "name": "Stater, Metapontion",
         "subject": "Ear of barley",
-        "image": null
+        "image": "assets/coins/nothing-great-is-sudden.webp"
       },
       "tags": {
         "feeling": [
@@ -478,7 +478,7 @@
       "coin": {
         "name": "Drachm, Kolophon",
         "subject": "Lyre",
-        "image": null
+        "image": "assets/coins/made-to-work-together.webp"
       },
       "tags": {
         "feeling": [
@@ -512,7 +512,7 @@
       "coin": {
         "name": "Stater, Kroton",
         "subject": "Tripod",
-        "image": null
+        "image": "assets/coins/know-the-port.webp"
       },
       "tags": {
         "feeling": [
@@ -545,7 +545,7 @@
       "coin": {
         "name": "Stater, Corinth",
         "subject": "Pegasos",
-        "image": null
+        "image": "assets/coins/worthy-of-the-best.webp"
       },
       "tags": {
         "feeling": [
@@ -576,9 +576,9 @@
       "try": "When regret or dread piles up, ask: what is hard about the next ten minutes? Handle that.",
       "example": "\"I've wasted years.\" The next ten minutes: write the email you've been avoiding.",
       "coin": {
-        "name": "Stater, Miletos",
-        "subject": "Lion looking back",
-        "image": null
+        "name": "Drachm, Knidos",
+        "subject": "Forepart of a lion",
+        "image": "assets/coins/only-this-part.webp"
       },
       "tags": {
         "feeling": [
@@ -612,7 +612,7 @@
       "coin": {
         "name": "Tetradrachm, Syracuse",
         "subject": "Arethousa and dolphins",
-        "image": null
+        "image": "assets/coins/the-river.webp"
       },
       "tags": {
         "feeling": [
@@ -645,9 +645,9 @@
       "try": "Notice one moment you compare yourself with someone. Ask how you'd act if neither of you had a title.",
       "example": "Envy at a friend's promotion. Without titles: you'd just be glad for them. Tell them so.",
       "coin": {
-        "name": "Tetradrachm",
-        "subject": "Ruler portrait, to pick from the coin shortlist",
-        "image": null
+        "name": "Tetradrachm, Lysimachia",
+        "subject": "Head of Alexander the Great",
+        "image": "assets/coins/the-same-end.webp"
       },
       "tags": {
         "feeling": [
@@ -681,7 +681,7 @@
       "coin": {
         "name": "Stater, Taras",
         "subject": "Rider on horseback",
-        "image": null
+        "image": "assets/coins/time-well-spent.webp"
       },
       "tags": {
         "feeling": [
@@ -713,9 +713,9 @@
       "try": "Choose one hour today and give it a single purpose. Protect it.",
       "example": "9 to 10 tomorrow morning: the portfolio case study, phone in another room.",
       "coin": {
-        "name": "Tetradrachm, Pella",
+        "name": "Stater, Pella",
         "subject": "Horse",
-        "image": null
+        "image": "assets/coins/this-hour.webp"
       },
       "tags": {
         "feeling": [

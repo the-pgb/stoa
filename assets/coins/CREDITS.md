@@ -4,7 +4,7 @@ All coin photographs are from the Cleveland Museum of Art Open Access collection
 
 Each image was cut out from its background and printed as a one-colour plate in Stoa ink. `tasks/coin-treatment.py` is the script that did it.
 
-Status: waiting for Paul's approval on PAU-17. Not used by the app yet.
+Status: approved by Paul on PAU-17 (15 Dec 2026). XVI was swapped from the Miletos stater to the Knidos drachm at his request.
 
 | Card | File | Object | Accession | Licence | Source |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Status: waiting for Paul's approval on PAU-17. Not used by the app yet.
 | XIII Made to work together | `assets/coins/made-to-work-together.webp` | Drachm: Lyre (reverse). Greek, minted at Kolophon (Ionia), c. 389–350 BCE | 1917.992.b | CC0 | https://clevelandart.org/art/1917.992.b |
 | XIV Know the port | `assets/coins/know-the-port.webp` | Stater: Tripod (obverse). Greek, minted at Kroton (South Italy), c. 530–510 BCE | 1916.985.a | CC0 | https://clevelandart.org/art/1916.985.a |
 | XV Worthy of the best | `assets/coins/worthy-of-the-best.webp` | Stater: Pegasos (obverse). Greece, Corinth, c. 350–338 BCE | 1916.984.a | CC0 | https://clevelandart.org/art/1916.984.a |
-| XVI Only this part | `assets/coins/only-this-part.webp` | Stater: Lion, crouching, l., looking behind, within frame (obverse). Greek, minted at Miletos (Ionia), 600–550 BCE | 2000.203.a | CC0 | https://clevelandart.org/art/2000.203.a |
+| XVI Only this part | `assets/coins/only-this-part.webp` | Drachm: Forepart of Lion (obverse). Greek, minted at Knidos (Karia), 465–449 BCE | 1917.994.a | CC0 | https://clevelandart.org/art/1917.994.a |
 | XVII The river | `assets/coins/the-river.webp` | Tetradrachm: Head of Artemis/Arethousa, dolphins (reverse). Greek, minted at Syracuse (Sicily), 485–478 BCE | 1917.987.b | CC0 | https://clevelandart.org/art/1917.987.b |
 | XVIII The same end | `assets/coins/the-same-end.webp` | Tetradrachm: Head of Alexander III [The Great] (obverse). Greek, Macedonian, minted at Lysimachia (Thrake), reign of Lysimachos, 297–281 BCE | 1917.984.a | CC0 | https://clevelandart.org/art/1917.984.a |
 | XIX Time well spent | `assets/coins/time-well-spent.webp` | Stater: Nude Warrior on Horseback (obverse). Greek, minted at Taras (South Italy), 334–302 BCE | 1916.987.a | CC0 | https://clevelandart.org/art/1916.987.a |
