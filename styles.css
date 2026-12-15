@@ -204,6 +204,9 @@ main {
 }
 
 img.coin {
+  width: min(86vw, 22rem);
+  height: auto;
+  margin: 1.5rem auto 1.75rem;
   border: 0;
   object-fit: contain;
 }
